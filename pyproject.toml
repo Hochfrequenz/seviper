@@ -46,7 +46,7 @@ coverage = [
     { include-group = "tests" },
 ]
 linting = [
-    "ruff==0.17.7",
+    "ruff==0.17.8",
     { include-group = "tests" },
 ]
 spell_check = [
